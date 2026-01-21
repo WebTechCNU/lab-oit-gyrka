@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Наш вибір | INTI RÁRI</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <main class="catalog container">
+    <div class="back-button">
+      <a href="homepage.html" class="back-link">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 18L9 12L15 6" stroke="#1B4725" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Головна
+      </a>
+    </div>
+
+    <h1 class="catalog-title">Наш вибір</h1>
+
+    <section class="product-grid">
+      <!-- Продукти додаються скриптом -->
+    </section>
+  </main>
+
+  <div class="pagination"></div>
+
+  <section class="newsletter">
+    <div class="newsletter-wrapper">
+      <div class="newsletter-text">
+        <h3>Будьте у курсі новинок та ексклюзивних пропозицій.</h3>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Електронна адреса" />
+        <button type="submit" class="btn-secondary">Підписатися</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="modal" id="product-modal">
+    <div class="modal-content">
+      <span class="modal-close" id="modal-close">&times;</span>
+      <div class="modal-image-wrapper">
+        <img src="" alt="" id="modal-image">
+      </div>
+      <div class="modal-details">
+        <h2 id="modal-title"></h2>
+        <p class="modal-brand" id="modal-brand"></p>
+        <p class="modal-description" id="modal-description"></p>
+        <p class="modal-price" id="modal-price"></p>
+        <button class="btn-secondary" id="add-to-cart-btn">Додати в кошик</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/scripts.js"></script>
+  <script src="js/new.js"></script>
+</body>
+</html>
